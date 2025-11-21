@@ -71,7 +71,7 @@ fun AltimeterUI(
     val P0 = 1013.25f
     val altitude = 44330f * (1f - (pressure / P0).toDouble().pow(1 / 5.255)).toFloat()
 
-    // Background 0–2000m 之间从浅到深
+    // Background 0–2000m 
     val dark = (altitude / 2000f).coerceIn(0f, 1f)
     val bgColor = Color(
         red = (1 - dark),
