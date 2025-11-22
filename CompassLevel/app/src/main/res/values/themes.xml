@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Use platform Material theme; Compose handles its own Material3 theming -->
+    <style name="Theme.CompassLevel" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FF111111</item>
+    </style>
+</resources>
